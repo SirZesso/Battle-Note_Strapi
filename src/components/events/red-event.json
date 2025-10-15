@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_events_red_events",
+  "info": {
+    "displayName": "red_event",
+    "icon": "alien"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "maxLength": 20,
+      "required": true
+    },
+    "visible": {
+      "type": "boolean",
+      "required": true,
+      "default": true
+    }
+  },
+  "config": {}
+}

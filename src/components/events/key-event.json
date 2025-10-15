@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_events_key_events",
+  "info": {
+    "displayName": "blue_event",
+    "icon": "key"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "maxLength": 20,
+      "required": true
+    },
+    "visible": {
+      "type": "boolean",
+      "required": true,
+      "default": true
+    }
+  },
+  "config": {}
+}
